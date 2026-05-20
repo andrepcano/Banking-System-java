@@ -8,6 +8,7 @@ This project simulates the nucleus of a digital bank, supporting different accou
 
 ## 🏗️ Project Structure
 
+```
 src/
 └── com/bank/
     ├── model/
@@ -23,7 +24,7 @@ src/
     │   ├── Bank.java
     │   └── BankService.java
     └── Main.java
-
+```
 ## ⚙️ Features
 
 - Create checking accounts with overdraft limit
